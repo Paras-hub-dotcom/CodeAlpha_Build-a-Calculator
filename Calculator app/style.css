@@ -1,0 +1,81 @@
+:root {
+    --bg-color: #1a1a1a;
+    --calc-bg: #2d2d2d;
+    --display-bg: #1f1f1f;
+    --text-color: #ffffff;
+    --number-bg: #4f4f4f;
+    --operator-bg: #ff9500;
+    --clear-bg: #d4d4d2;
+    --clear-text: #1c1c1c;
+    --equals-bg: #ff9500;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 380px;
+    background-color: var(--calc-bg);
+    border: none;
+    border-radius: 20px;
+}
+
+#display-container {
+    background-color: var(--display-bg);
+    border-radius: 12px;
+    padding: 10px;
+}
+
+#display {
+    font-size: 3.5rem;
+    font-weight: 300;
+    height: 80px;
+    border: none;
+    background: transparent;
+    color: var(--text-color);
+    transition: font-size 0.2s ease-in-out;
+}
+
+/* Class to shrink font for long numbers */
+.display-shrink {
+    font-size: 2rem !important;
+}
+
+.btn {
+    font-size: 1.75rem;
+    height: 70px;
+    border-radius: 12px;
+    border: none;
+    transition: all 0.15s ease;
+    color: var(--text-color);
+}
+
+.btn-number, .btn-equals {
+    background-color: var(--number-bg);
+}
+
+.btn-operator {
+    background-color: var(--operator-bg);
+}
+
+.btn-clear {
+    background-color: var(--clear-bg);
+    color: var(--clear-text);
+}
+
+.btn-equals {
+    background-color: var(--equals-bg);
+}
+
+/* Animation class for button press */
+.pressed {
+    transform: scale(0.96);
+    filter: brightness(1.2);
+}
